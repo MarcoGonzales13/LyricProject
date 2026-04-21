@@ -1,0 +1,207 @@
+.sekuya-regular {
+  font-family: "Sekuya", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p{
+    font-family: "Sekuya", system-ui;
+    font-size: 200%;
+}
+nav{
+    position: absolute;
+    top:85%;
+    left:97%;
+}
+
+#starting {
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    opacity: 0;
+    animation: float,fadeIn,outline;
+    animation-delay: 0.0ms;
+    animation-duration: 10s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+    
+}
+
+#startingTwo{
+      position: absolute;
+    top: 50%;
+    left: 20%;
+     animation: float, rotate,outline;
+   animation-delay: 2s;
+   animation-duration: 10s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+#startingThree{
+      position: absolute;
+    top: 50%;
+    left: 20%;
+    animation: float,outline;
+    animation-delay: .2ms;
+    animation-duration: 10s;
+    animation-timing-function: ease-in-out 5s;
+    animation-iteration-count: infinite;
+
+
+}
+#startingFour{
+      position: absolute;
+    top: 50%;
+    left: 20%;
+       animation: fadeOut,outline;
+    animation-delay: 0.2s;
+    animation-duration: 4s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 8;
+    animation-fill-mode: forwards;
+}
+
+ #startingFive{
+      position: absolute;
+    top: 50%;
+    left: 20%;
+    animation: float,outline;
+    animation-delay: .2ms;
+    animation-duration: 10s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+#startingSix{
+      position: absolute;
+    top: 50%;
+    left: 20%;
+    animation: textSize,float,outline;
+    animation-delay: .0s;
+    animation-timing-function: ease-in-out;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}
+#startingSeven{
+      position: absolute;
+    top: 45%;
+    left:12%;
+      animation: up,outline;
+    animation-delay: 0.2s;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+
+@keyframes up {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+ @keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+ @keyframes fadeOut {
+    from{
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes float {
+    from{
+        transform: translateY(300px);
+    }
+    to {
+        transform: translateY(-800px);
+    }
+    
+  
+}
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg) translateX(0);
+        opacity: 0;
+    }
+    25%{
+        transform: rotate(-360deg);
+    }
+    50%{
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg) translateX(1400px);
+        opacity: 1;
+    }
+}
+@keyframes hovering {
+	0% {
+		box-shadow: 0 5px 15px 0px rgba(0,0,0,0.6);
+		transform: translatey(0px);
+	}
+	50% {
+		box-shadow: 0 25px 15px 0px rgba(0,0,0,0.2);
+		transform: translateY(-20px);
+	}
+	100% {
+		box-shadow: 0 5px 15px 0px rgba(0,0,0,0.6);
+		transform: translateY(0px);
+	}
+}
+
+@keyframes textSize{
+    0%{
+        font-size: 100%;
+
+    }
+    25%{
+        font-size: 150%;
+    }
+    50%{
+        font-size: 175%;
+    }
+    75%{
+        font-size: 150%;
+    }
+    100%{
+        font-size: 100%;
+    }
+}
+@keyframes pullAway {
+    0%{
+        tranform:translateX (0px);
+
+    }
+
+    100%{
+        transform:translateX (-500px);
+    
+
+    }
+
+}
+.outline {
+    color: white;
+    animation: outline 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes outline {
+    from {
+        text-shadow: 0 0 5px #fff;
+    }
+    to {
+        text-shadow: 0 0 20px #00ffff;
+    }
+}
